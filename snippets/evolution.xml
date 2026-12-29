@@ -46,4 +46,33 @@
   <project path="vendor/unbundled_google/libs/AndroidNextEffects" name="vendor_unbundled_google_libs_AndroidNextEffects" remote="atelier" />
   <project path="vendor/unbundled_google/packages/SettingsGoogle" name="vendor_unbundled_google_packages_SettingsGoogle" remote="evo" />
   <project path="vendor/unbundled_google/packages/SystemUIGoogle" name="vendor_unbundled_google_packages_SystemUIGoogle" remote="evo" />
+
+  <!-- Open LineageOS changes for CP4A, drop once merged -->
+  <extend-project name="LineageOS/android_device_lineage_sepolicy" revision="refs/changes/90/524590/1" />
+  <extend-project name="LineageOS/android_external_openssh" revision="refs/changes/91/524691/1" />
+  <extend-project name="LineageOS/android_frameworks_av" revision="refs/changes/06/523606/1" />
+  <extend-project name="LineageOS/android_frameworks_libs_systemui" revision="refs/changes/82/522582/1" />
+  <extend-project name="LineageOS/android_frameworks_native" revision="refs/changes/00/524700/1" />
+  <extend-project name="LineageOS/android_hardware_lineage_compat" revision="refs/changes/06/524806/1" />
+  <extend-project name="LineageOS/android_hardware_lineage_wfd" revision="refs/changes/41/524441/1" />
+  <extend-project name="LineageOS/android_packages_apps_DocumentsUI" revision="refs/changes/86/524286/1" />
+  <extend-project name="LineageOS/android_packages_apps_Launcher3" revision="refs/changes/79/522879/6" />
+  <extend-project name="LineageOS/android_packages_apps_Seedvault" revision="refs/changes/24/520324/1" />
+  <extend-project name="LineageOS/android_packages_apps_ThemePicker" revision="refs/changes/05/524405/1" />
+  <extend-project name="LineageOS/android_packages_apps_TvSettings" revision="refs/changes/77/524677/2" />
+  <extend-project name="LineageOS/android_packages_apps_Twelve" revision="refs/changes/25/516625/3" />
+  <extend-project name="LineageOS/android_packages_apps_WallpaperPicker2" revision="refs/changes/06/524406/1" />
+  <extend-project name="LineageOS/android_packages_modules_Bluetooth" revision="refs/changes/45/520045/1" />
+  <extend-project name="LineageOS/android_packages_modules_Connectivity" revision="refs/changes/87/520187/1" />
+  <extend-project name="LineageOS/android_packages_resources_devicesettings" revision="refs/changes/12/520512/1" />
+  <extend-project name="LineageOS/android_packages_services_Car" revision="refs/changes/09/524409/1" />
+  <extend-project name="LineageOS/android_system_memory_libdmabufheap" revision="refs/changes/30/522730/1" />
+  <extend-project name="LineageOS/android_system_sepolicy" revision="refs/changes/19/524519/1" />
+  <extend-project name="LineageOS/android_tools_extract-utils" revision="refs/changes/96/522696/3" />
+
+  <!-- Same, for Qualcomm devices -->
+  <extend-project path="hardware/qcom-caf/sm8850/audio/pal" name="LineageOS/android_vendor_qcom_opensource_arpal-lx" revision="refs/changes/83/524483/1" />
+  <extend-project path="hardware/qcom-caf/sm8850/audio/primary-hal" name="LineageOS/android_hardware_qcom_audio-ar" revision="refs/changes/85/524485/1" />
+  <extend-project path="hardware/qcom-caf/wlan" name="LineageOS/android_hardware_qcom_wlan" revision="refs/changes/51/520651/1" />
+  <extend-project path="vendor/qcom/opensource/audio-hal/st-hal" name="LineageOS/android_vendor_qcom_opensource_audio-hal_st-hal" revision="refs/changes/94/518494/3" />
 </manifest>
