@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote  name="evo"
+           fetch="https://github.com/Evolution-X-Classic"
+           revision="refs/heads/cinnamonbun" />
+
+  <remote  name="evo-devices"
+           fetch="https://github.com/Evolution-X-Devices"
+           revision="refs/heads/cnb-q2" />
+
+  <remote  name="atelier"
+           fetch="https://github.com/Atelier-AOSP"
+           revision="refs/heads/cp4a" />
+
+  <!-- LineageOS forks -->
+  <project path="build/make" name="android_build" groups="pdk,sysui-studio" remote="evo">
+    <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
+    <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
+    <linkfile src="core" dest="build/core" />
+    <linkfile src="envsetup.sh" dest="build/envsetup.sh" />
+    <linkfile src="target" dest="build/target" />
+    <linkfile src="tools" dest="build/tools" />
+  </project>
+  <project path="build/soong" name="android_build_soong" groups="pdk,tradefed,sysui-studio" remote="evo" />
+  <project path="bootable/recovery" name="android_bootable_recovery" groups="pdk" remote="evo" />
+  <project path="frameworks/base" name="android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="evo" />
+  <project path="lineage-sdk" name="android_lineage-sdk" remote="evo" />
+  <project path="packages/apps/LineageParts" name="android_packages_apps_LineageParts" remote="evo" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="evo" />
+  <project path="packages/apps/SetupWizard" name="android_packages_apps_SetupWizard" remote="evo" />
+  <project path="packages/apps/Updater" name="android_packages_apps_Updater" remote="evo" />
+  <project path="packages/services/Telecomm" name="android_packages_services_Telecomm" groups="pdk-cw-fs,pdk-fs" remote="evo" />
+  <project path="system/core" name="android_system_core" groups="pdk" remote="evo" />
+  <project path="vendor/lineage" name="android_vendor_lineage" remote="evo" />
+
+  <!-- Evolution X Classic additions -->
+  <project path="device/evolution/sepolicy" name="android_device_evolution_sepolicy" remote="evo" />
+  <project path="vendor/evolution" name="android_vendor_evolution" remote="evo" />
+
+  <!-- Vendor projects -->
+  <project path="vendor/google/gms" name="vendor_google_gms" remote="evo" />
+  <project path="vendor/google/interfaces" name="vendor_google_interfaces" remote="atelier" />
+  <project path="vendor/google/libraries" name="vendor_google_libraries" remote="atelier" />
+  <project path="vendor/unbundled_google/libraries" name="vendor_unbundled_google_libraries" remote="atelier" />
+  <project path="vendor/unbundled_google/libs/AndroidNextEffects" name="vendor_unbundled_google_libs_AndroidNextEffects" remote="atelier" />
+  <project path="vendor/unbundled_google/packages/SettingsGoogle" name="vendor_unbundled_google_packages_SettingsGoogle" remote="evo" />
+  <project path="vendor/unbundled_google/packages/SystemUIGoogle" name="vendor_unbundled_google_packages_SystemUIGoogle" remote="evo" />
+</manifest>
